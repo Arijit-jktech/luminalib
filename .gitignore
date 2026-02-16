@@ -141,4 +141,4 @@ frontend/.vercel/
 .cache/
 .tmp/
 tmp/
-local-development/
+local_development/
